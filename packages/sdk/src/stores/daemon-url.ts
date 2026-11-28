@@ -1,4 +1,4 @@
-import { createStore2 } from '../compiled/store/store2.ts';
+import { createStore } from '../compiled/store/store.ts';
 import { WHATCODE_ROOT } from '../config/constants.ts';
 import * as z from 'zod/v4/mini';
 
@@ -11,4 +11,4 @@ export const getDaemonUrl = async () => {
 
 export const clearDaemonUrl = () => daemonUrlStore.clear();
 
-const daemonUrlStore = createStore2('daemon-url', z.strictObject({ url: z.string() }), { directory: WHATCODE_ROOT });
+const daemonUrlStore = createStore('daemon-url', z.strictObject({ url: z.string() }), { directory: WHATCODE_ROOT });

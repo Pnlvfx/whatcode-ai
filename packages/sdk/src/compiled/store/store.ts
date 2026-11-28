@@ -4,10 +4,12 @@ Do not modify it manually
 */
 
 import * as z from 'zod/v4/core';
-import fs from 'node:fs/promises';
+import nodeFs from 'node:fs/promises';
 import path from 'node:path';
 import { isErrorWithCode } from '../core/errors/code.ts';
-import { parseError } from '../core/error.ts';
+import { safeTryCatch } from '../core/try-catch.ts';
+import { safeParseJson } from '../core/json.ts';
+import { fs } from '../node/fs.ts';
 
 export type StoreError =
   { type: 'validation'; message: string; data: unknown } | { type: 'fs'; message: string } | { type: 'json'; message: string; raw: string };
@@ -20,7 +22,7 @@ export interface StoreParams<T extends z.$ZodType> {
   persist?: boolean;
 }
 
-export interface StoreResult<T extends z.$ZodType, TParams extends StoreParams<T>> {
+export interface Store<T extends z.$ZodType, TParams extends StoreParams<T>> {
   get: TParams['initial'] extends z.infer<T> ? () => Promise<StoreOpResult<z.infer<T>>> : () => Promise<StoreOpResult<z.infer<T> | undefined>>;
   set: (
     value: z.infer<T> | ((prev: TParams['initial'] extends z.infer<T> ? z.infer<T> : z.infer<T> | undefined) => z.infer<T> | Promise<z.infer<T>>),
@@ -29,34 +31,29 @@ export interface StoreResult<T extends z.$ZodType, TParams extends StoreParams<T
   clear: () => Promise<void>;
 }
 
-export const createStore2 = <T extends z.$ZodType, TParams extends StoreParams<T>>(
+export const createStore = <T extends z.$ZodType, TParams extends StoreParams<T>>(
   name: string,
   schema: T,
   { directory, initial, persist = true }: TParams,
-): StoreResult<T, TParams> => {
+): Store<T, TParams> => {
   let isInitialized = false;
   type StoreType = z.infer<T>;
   const configFile = path.join(directory, `${name}.json`);
 
   const getBuffer = async () => {
-    try {
-      const data = await fs.readFile(configFile);
-      return { data };
-    } catch (err) {
-      return isErrorWithCode(err) && err.code === 'ENOENT'
+    const result = await safeTryCatch(nodeFs.readFile(configFile));
+    if (result.error) {
+      return isErrorWithCode(result.error) && result.error.code === 'ENOENT'
         ? { data: undefined }
-        : { error: { type: 'fs' as const, message: parseError(err).message } };
+        : { error: { type: 'fs' as const, message: result.error.message } };
     }
+    return { data: result.data };
   };
 
   const initialize = async () => {
     if (persist) {
-      try {
-        await fs.mkdir(directory, { recursive: true });
-      } catch (err) {
-        return { error: { type: 'fs' as const, message: parseError(err).message } };
-      }
-
+      const result = await safeTryCatch(nodeFs.mkdir(directory, { recursive: true }));
+      if (result.error) return { error: { type: 'fs' as const, message: result.error.message } };
       const { data, error } = await getBuffer();
       if (error) return { error };
       if (data) {
@@ -81,26 +78,21 @@ export const createStore2 = <T extends z.$ZodType, TParams extends StoreParams<T
       if (bufferData.error) return { error: bufferData.error };
       if (!bufferData.data) return { data: initial };
       const raw = bufferData.data.toString();
-      try {
-        // eslint-disable-next-line @typescript-eslint/no-unsafe-type-assertion
-        currentConfig = JSON.parse(raw) as StoreType;
-      } catch (err) {
-        return { error: { type: 'json' as const, message: parseError(err).message, raw } };
-      }
+      const parsed = safeParseJson(raw);
+      if (parsed.error) return { error: { type: 'json' as const, message: parsed.error.message, raw } };
+      // eslint-disable-next-line @typescript-eslint/no-unsafe-type-assertion
+      currentConfig = parsed.data as StoreType;
     }
 
     return { data: currentConfig ?? initial };
   };
 
   const write = async (value: StoreType): Promise<StoreOpResult<StoreType>> => {
-    const result = await z.safeParseAsync(schema, value);
-    if (!result.success) return { error: { type: 'validation' as const, message: result.error.message, data: value } };
+    const result = z.safeParse(schema, value);
+    if (result.error) return { error: { type: 'validation' as const, message: result.error.message, data: value } };
     if (persist) {
-      try {
-        await fs.writeFile(configFile, JSON.stringify(result.data));
-      } catch (err) {
-        return { error: { type: 'fs' as const, message: parseError(err).message } };
-      }
+      const writeResult = await fs.writeFile(configFile, JSON.stringify(result.data));
+      if (writeResult.error) return { error: { type: 'fs' as const, message: writeResult.error.message } };
     }
     currentConfig = result.data;
     return { data: currentConfig };
@@ -117,7 +109,7 @@ export const createStore2 = <T extends z.$ZodType, TParams extends StoreParams<T
       const { data, error } = await get();
       if (error) return { error };
       if (data === undefined) return { data: undefined };
-      const result = await z.safeParseAsync(schema, data);
+      const result = z.safeParse(schema, data);
       return result.error ? { error: { type: 'validation' as const, message: result.error.message, data } } : { data: result.data };
     },
     set: async (value: StoreType | ((prev: StoreType | undefined) => StoreType | Promise<StoreType>)) => {
@@ -136,16 +128,12 @@ export const createStore2 = <T extends z.$ZodType, TParams extends StoreParams<T
     clear: async () => {
       if (initial === undefined) {
         if (persist) {
-          try {
-            await fs.rm(configFile);
-          } catch {
-            /* empty */
-          }
+          await fs.rm(configFile);
         }
         currentConfig = undefined;
       } else {
         await write(initial);
       }
     },
-  } as StoreResult<T, TParams>;
+  } as Store<T, TParams>;
 };

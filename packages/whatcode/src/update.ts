@@ -1,4 +1,4 @@
-import { WHATCODE_ROOT, createStore2, parseError, logger } from '@whatcode-ai/sdk/internals';
+import { WHATCODE_ROOT, createStore, parseError, logger } from '@whatcode-ai/sdk/internals';
 import semver from 'semver';
 import * as z from 'zod/v4/mini';
 import pkgJson from '../package.json' with { type: 'json' };
@@ -9,7 +9,7 @@ const COMMAND_TIMEOUT_MS = 10_000;
 const cacheSchema = z.strictObject({ latest: z.string(), checkedAt: z.number() });
 // eslint-disable-next-line no-restricted-properties
 const npmResponseSchema = z.object({ version: z.string() });
-const store = createStore2('update-check', cacheSchema, { directory: WHATCODE_ROOT });
+const store = createStore('update-check', cacheSchema, { directory: WHATCODE_ROOT });
 
 export const checkForUpdate = async (currentVersion: string) => {
   const { data: latest, error } = await getLatestVersion();

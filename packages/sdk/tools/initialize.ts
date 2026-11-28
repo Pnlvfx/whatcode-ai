@@ -34,7 +34,7 @@ await copyFilesFromFolder([
   {
     inputFolder: path.join(packages.goatjs, 'packages', 'core', 'src'),
     outputFolder: path.join(output, 'core'),
-    files: ['capitalize.ts', 'error.ts', 'number.ts', 'try-catch.ts'],
+    files: ['capitalize.ts', 'error.ts', 'number.ts', 'try-catch.ts', 'json.ts'],
   },
   {
     inputFolder: path.join(packages.goatjs, 'packages', 'core', 'src', 'errors'),
@@ -44,17 +44,17 @@ await copyFilesFromFolder([
   {
     inputFolder: path.join(packages.goatjs, 'packages', 'store', 'src'),
     outputFolder: path.join(output, 'store'),
-    files: ['store2.ts'],
+    files: ['store.ts'],
   },
   {
     inputFolder: path.join(packages.goatjs, 'packages', 'node', 'src'),
     outputFolder: path.join(output, 'node'),
-    files: ['logger.ts'],
+    files: ['logger.ts', 'fs.ts'],
   },
   {
     inputFolder: path.join(packages.goatjs, 'packages', 'tailscale', 'src'),
     outputFolder: path.join(output, 'tailscale'),
-    files: '*',
+    files: ['tailscale.ts', 'types.ts', 'schemas.ts'],
   },
   {
     inputFolder: path.join(packages.whatcode, 'src', 'lib'),

@@ -1,6 +1,6 @@
 import * as z from 'zod/v4/mini';
 import { WHATCODE_ROOT } from '../config/constants.ts';
-import { createStore2, type StoreOpResult } from '../compiled/store/store2.ts';
+import { createStore, type StoreOpResult } from '../compiled/store/store.ts';
 import { logger } from '../logger.ts';
 
 const scheduledPromptSchema = z.strictObject({
@@ -13,7 +13,7 @@ const scheduledPromptSchema = z.strictObject({
   error: z.optional(z.string()),
 });
 
-const scheduledPromptsStore = createStore2('scheduled-prompts', z.array(scheduledPromptSchema), { directory: WHATCODE_ROOT, initial: [] });
+const scheduledPromptsStore = createStore('scheduled-prompts', z.array(scheduledPromptSchema), { directory: WHATCODE_ROOT, initial: [] });
 
 const validationResult = await scheduledPromptsStore.validate();
 if (validationResult.error) {

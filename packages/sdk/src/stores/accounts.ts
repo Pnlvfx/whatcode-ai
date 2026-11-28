@@ -1,6 +1,6 @@
 import * as z from 'zod/v4/mini';
 import { WHATCODE_AUTH } from '../config/constants.ts';
-import { createStore2 } from '../compiled/store/store2.ts';
+import { createStore } from '../compiled/store/store.ts';
 import { logger } from '../logger.ts';
 
 const accountSchema = z.strictObject({
@@ -11,7 +11,7 @@ const accountSchema = z.strictObject({
   token: z.string(),
 });
 
-const accountsStore = createStore2('accounts', z.array(accountSchema), { directory: WHATCODE_AUTH, initial: [] });
+const accountsStore = createStore('accounts', z.array(accountSchema), { directory: WHATCODE_AUTH, initial: [] });
 
 const validationResult = await accountsStore.validate();
 if (validationResult.error) {

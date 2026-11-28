@@ -1,4 +1,4 @@
-import { createStore2 } from '../compiled/store/store2.ts';
+import { createStore } from '../compiled/store/store.ts';
 import * as z from 'zod/v4/mini';
 import os from 'node:os';
 import { logger } from '../logger.ts';
@@ -14,7 +14,7 @@ const identitySchema = z.strictObject({
   tunnel: z.optional(z.string()),
 });
 
-const identityStore = createStore2('identity', identitySchema, { persist: false, directory: '' });
+const identityStore = createStore('identity', identitySchema, { persist: false, directory: '' });
 
 const validationResult = await identityStore.validate();
 
