@@ -38,8 +38,8 @@
     "@whatcode-ai/whatcode": "workspace:*"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@eslint/config-helpers": "^0.7.0",
     "@goatjs/dbz": "^2.112.0",
     "@goatjs/doctor": "^2.80.0",

@@ -46,13 +46,13 @@
   "dependencies": {
     "@hono/node-server": "^2.1.11",
     "@hono/standard-validator": "^0.4.1",
-    "@opencode/client": "^2.4.2",
+    "@opencode/client": "^2.4.3",
     "@opentunnel/client": "^0.7.0",
     "execa": "^10.2.1",
     "exit-hook": "^5.1.0",
     "hono": "^4.13.23",
     "node-machine-id": "^1.1.12",
-    "undici": "^8.13.1"
+    "undici": "^8.14.0"
   },
   "devDependencies": {
     "@eslint/config-helpers": "^0.7.0",
