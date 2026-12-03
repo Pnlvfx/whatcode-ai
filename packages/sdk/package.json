@@ -46,7 +46,7 @@
   "dependencies": {
     "@hono/node-server": "^2.1.11",
     "@hono/standard-validator": "^0.4.1",
-    "@opencode/client": "^2.4.3",
+    "@opencode/client": "^2.4.4",
     "@opentunnel/client": "^0.7.0",
     "execa": "^10.2.1",
     "exit-hook": "^5.1.0",
@@ -56,7 +56,7 @@
   },
   "devDependencies": {
     "@eslint/config-helpers": "^0.7.0",
-    "@goatjs/dbz": "^2.112.0",
+    "@goatjs/dbz": "^2.113.0",
     "@goatjs/node-monorepo-eslint": "^3.58.0",
     "@goatjs/rimraf": "^2.15.0",
     "@goatjs/typescript-config": "^2.5.0",
