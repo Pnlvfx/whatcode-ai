@@ -1,3 +1,13 @@
+## [2.9.0](compare/%40whatcode-ai%2Fwhatcode%402.8.3...%40whatcode-ai%2Fwhatcode%402.9.0) "@whatcode-ai/whatcode" (2026-12-09)
+
+### ⚠ BREAKING CHANGES
+
+* requires Node.js 22.12 or newer and hono ^5.0.0
+
+### Features
+
+* migrate to hono 5 caf9de4
+
 ## [2.8.3](compare/%40whatcode-ai%2Fwhatcode%402.8.2...%40whatcode-ai%2Fwhatcode%402.8.3) "@whatcode-ai/whatcode" (2026-11-19)
 
 ### Features
