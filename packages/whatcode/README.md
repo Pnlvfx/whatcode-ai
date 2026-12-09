@@ -7,7 +7,7 @@ Full documentation at **[whatcode.app](https://whatcode.app)**.
 ## Requirements
 
 - [OpenCode](https://opencode.ai) installed
-- Node.js 22.5 or newer
+- Node.js 22.12 or newer
 
 ## Usage
 

@@ -13,7 +13,7 @@ This guide walks you through connecting the WhatCode mobile companion to your ma
 ## Requirements
 
 - [OpenCode](https://opencode.ai) installed
-- Node.js 22.5 or newer available on your PATH
+- Node.js 22.12 or newer available on your PATH
 - A computer running macOS, Linux or Windows to run OpenCode and the daemon
 - The WhatCode app installed on your iPhone. [Download on the App Store](https://apps.apple.com/us/app/whatcode/id6760623503)
 

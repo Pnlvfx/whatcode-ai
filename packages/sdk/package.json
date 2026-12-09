@@ -50,7 +50,7 @@
     "@opentunnel/client": "^0.7.0",
     "execa": "^10.2.1",
     "exit-hook": "^5.1.0",
-    "hono": "^4.13.23",
+    "hono": "^5.0.0",
     "node-machine-id": "^1.1.12",
     "undici": "^8.14.1"
   },
@@ -69,7 +69,7 @@
     "zod": "^4.4.3"
   },
   "engines": {
-    "node": ">=22.5.0"
+    "node": ">=22.12.0"
   },
   "publishConfig": {
     "access": "public",

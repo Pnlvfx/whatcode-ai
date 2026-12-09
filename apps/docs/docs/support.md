@@ -38,7 +38,7 @@ npx @whatcode-ai/whatcode reset
 Tap **Continue without QR** and enter your server URL manually. Run `whatcode pair` while the daemon is running to print the URL and password.
 
 **OpenCode won't start**
-Make sure OpenCode is installed and that Node.js 22.5 or newer is available on your PATH. See the [OpenCode documentation](https://opencode.ai/docs) for installation instructions.
+Make sure OpenCode is installed and that Node.js 22.12 or newer is available on your PATH. See the [OpenCode documentation](https://opencode.ai/docs) for installation instructions.
 
 **Something looks wrong and I need more detail**
 Start the daemon with `--log-level debug` to enable verbose logging. It shows incoming connections, notification dispatches, and Tailscale state.

@@ -1,8 +1,8 @@
-import { createMiddleware } from 'hono/factory';
+import { defineMiddleware } from 'hono/handler';
 import { timingSafeEqual } from 'node:crypto';
 
 export const basicAuth = (password: string) =>
-  createMiddleware((c, next) => (isAuthorized(c.req.header('authorization'), password) ? next() : Promise.resolve(c.json({ message: 'Unauthorized' }, 401))));
+  defineMiddleware((c, next) => (isAuthorized(c.req.header('authorization'), password) ? next() : Promise.resolve(c.json({ message: 'Unauthorized' }, 401))));
 
 const isAuthorized = (authorization: string | undefined, password: string) => {
   if (!authorization?.startsWith('Basic ')) return false;

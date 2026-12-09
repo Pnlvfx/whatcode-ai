@@ -1,4 +1,4 @@
-import { createMiddleware } from 'hono/factory';
+import { defineMiddleware } from 'hono/handler';
 import { timingSafeEqual } from 'node:crypto';
 import { getAccounts, type Account } from '../stores/accounts.ts';
 
@@ -6,7 +6,7 @@ export interface UserAuthEnv {
   Variables: { account: Account };
 }
 
-export const userAuth = createMiddleware<UserAuthEnv>(async (c, next) => {
+export const userAuth = defineMiddleware<UserAuthEnv>(async (c, next) => {
   const authorization = c.req.header('x-whatcode-auth');
   if (!authorization?.startsWith('Bearer ')) return c.json({ message: 'Unauthorized' }, 401);
   const token = authorization.slice('Bearer '.length);
