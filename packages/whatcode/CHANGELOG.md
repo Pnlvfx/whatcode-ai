@@ -1,3 +1,5 @@
+## [2.10.0](compare/%40whatcode-ai%2Fwhatcode%402.9.0...%40whatcode-ai%2Fwhatcode%402.10.0) "@whatcode-ai/whatcode" (2026-12-17)
+
 ## [2.9.0](compare/%40whatcode-ai%2Fwhatcode%402.8.3...%40whatcode-ai%2Fwhatcode%402.9.0) "@whatcode-ai/whatcode" (2026-12-09)
 
 ### ⚠ BREAKING CHANGES
