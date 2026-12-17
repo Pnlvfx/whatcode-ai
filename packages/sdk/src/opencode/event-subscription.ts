@@ -64,7 +64,7 @@ const dispatchEvent = async (event: V2Event): Promise<void> => {
 };
 
 const logStreamError = (err: unknown, delay: number): void => {
-  const seconds = (delay / 1000).toString();
+  const seconds = String(delay / 1000);
 
   if (err instanceof ClientError && err.reason === 'Transport') {
     logger.warn('event-subscription', `opencode service disconnected, reconnecting in ${seconds}s...`);

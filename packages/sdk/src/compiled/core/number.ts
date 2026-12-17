@@ -4,17 +4,7 @@ Do not modify it manually
 */
 
 // eslint-disable-next-line @typescript-eslint/no-unsafe-type-assertion
-export const numberToString = <K extends number>(number: K) => number.toString() as `${K}`;
-
-// most of the time we do if (!) on a number
-// which will also affect 0 and maybe other numbers,
-// this will check it correctly
-export const isNumber = (value: string | number | undefined | null): value is number => {
-  if (typeof value === 'number') return true;
-  if (value === undefined || value === null) return false;
-  const result = toNumber(value);
-  return typeof result.data === 'number';
-};
+export const numberToString = <K extends number>(number: K) => String(number) as `${K}`;
 
 export const toNumber = <T extends string>(string: T) => {
   type StringToNumber<T extends string> = T extends `${infer N extends number}` ? N : number;

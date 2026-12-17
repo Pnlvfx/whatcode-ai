@@ -42,10 +42,10 @@
     "@docusaurus/types": "3.10.2",
     "@goatjs/dbz": "^2.117.0",
     "@goatjs/rimraf": "^2.15.0",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "execa": "^10.2.1",
     "typescript": "^6.0.3",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.174.0"
   },
   "engines": {
     "node": ">=20.0"

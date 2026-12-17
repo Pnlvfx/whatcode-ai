@@ -55,7 +55,7 @@ export const createWhatcodeServer = async (options: WhatcodeServerConfig = {}) =
   const { client, endpoint } = opencodeData.data;
 
   // checkOpencodeMinVersion(opencodeVersion);
-  const daemonUrl = `http://${ipData.data}:${port.toString()}`;
+  const daemonUrl = `http://${ipData.data}:${String(port)}`;
   startEventSubscription(client);
   startNotifications(client);
   startScheduler(client);
@@ -116,5 +116,5 @@ const resolveOptions = async ({ tailscale, tailscaleHttpsPort, tunnel, password,
 
 const validatePort = (name: string, value: number | undefined) => {
   const isValid = value === undefined || z.safeParse(portSchema, value).success;
-  return isValid ? undefined : { type: 'config' as const, message: `Invalid ${name} (${value.toString()}): it must be an integer between 1 and 65535.` };
+  return isValid ? undefined : { type: 'config' as const, message: `Invalid ${name} (${String(value)}): it must be an integer between 1 and 65535.` };
 };

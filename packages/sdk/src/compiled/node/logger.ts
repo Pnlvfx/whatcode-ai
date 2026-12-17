@@ -4,6 +4,7 @@ Do not modify it manually
 */
 
 /* eslint-disable no-console */
+import { ansiEscape } from './ansi.ts';
 
 export type LogLevel = 'none' | 'info' | 'debug';
 
@@ -15,14 +16,14 @@ interface Logger {
   init: (options: { logLevel: LogLevel }) => void;
 }
 
-const reset = '\u{1B}[0m';
+const reset = `${ansiEscape}[0m`;
 
 const colors = {
-  gray: '\u{1B}[90m',
-  cyan: '\u{1B}[36m',
-  yellow: '\u{1B}[33m',
-  red: '\u{1B}[31m',
-  green: '\u{1B}[32m',
+  gray: `${ansiEscape}[90m`,
+  cyan: `${ansiEscape}[36m`,
+  yellow: `${ansiEscape}[33m`,
+  red: `${ansiEscape}[31m`,
+  green: `${ansiEscape}[32m`,
 } as const;
 
 export const createLogger = () => {

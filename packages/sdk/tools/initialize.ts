@@ -49,7 +49,7 @@ await copyFilesFromFolder([
   {
     inputFolder: path.join(packages.goatjs, 'packages', 'node', 'src'),
     outputFolder: path.join(output, 'node'),
-    files: ['logger.ts', 'fs.ts'],
+    files: ['logger.ts', 'fs.ts', 'ansi.ts'],
   },
   {
     inputFolder: path.join(packages.goatjs, 'packages', 'tailscale', 'src'),

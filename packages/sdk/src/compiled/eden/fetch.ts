@@ -29,7 +29,7 @@ const ensureErrorMessage = async (response: Response) => {
 
   const message =
     [text?.trim(), response.statusText].find((candidate) => candidate !== undefined && candidate !== '') ??
-    `Request failed (${response.status.toString()})`;
+    `Request failed (${String(response.status)})`;
   return createErrorResponse(response.status, response.statusText, message);
 };
 

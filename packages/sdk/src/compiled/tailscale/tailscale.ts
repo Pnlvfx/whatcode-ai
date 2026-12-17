@@ -27,13 +27,13 @@ export const createTailscale = ({ logLevel = 'none' }: TailscaleOptions = {}): T
     // eslint-disable-next-line parallelize/no-sequential-await -- prerequisite chain: installed → daemon reachable → hostname; each step only makes sense if the prior succeeded
     await assertTailscaleInstalled();
     const hostname = await readHostname();
-    const serveKey = `${hostname}:${httpsPort.toString()}`;
-    const portSuffix = httpsPort === DEFAULT_HTTPS_PORT ? '' : `:${httpsPort.toString()}`;
+    const serveKey = `${hostname}:${String(httpsPort)}`;
+    const portSuffix = httpsPort === DEFAULT_HTTPS_PORT ? '' : `:${String(httpsPort)}`;
     const url = `https://${hostname}${portSuffix}`;
     const existing = findServe(await readServeStatus(), serveKey);
     if (existing === undefined) return { url, serveKey, reused: false };
     const proxy = existing.Handlers?.['/']?.Proxy;
-    if (proxy !== `http://127.0.0.1:${port.toString()}`) {
+    if (proxy !== `http://127.0.0.1:${String(port)}`) {
       throw new Error(`[tailscale] ${serveKey} is already served (${proxy ?? 'non-proxy handler'}), use another httpsPort or stop it first`);
     }
     logger.debug('tailscale', `${url} already proxies ${proxy}, reusing it`);
@@ -46,7 +46,7 @@ export const createTailscale = ({ logLevel = 'none' }: TailscaleOptions = {}): T
       if (reused) return { ...alreadyServed(url), exited: Promise.withResolvers<SessionExit>().promise };
 
       logger.debug('tailscale', `starting session serve on ${url}`);
-      const subprocess = execa('tailscale', ['serve', `--https=${httpsPort.toString()}`, '--yes', port.toString()], { reject: false });
+      const subprocess = execa('tailscale', ['serve', `--https=${String(httpsPort)}`, '--yes', String(port)], { reject: false });
       const deadline = Date.now() + STARTUP_TIMEOUT_MS;
 
       const waitUntilServing = async (): Promise<'ready' | 'timeout' | Awaited<typeof subprocess>> => {
@@ -81,7 +81,7 @@ export const createTailscale = ({ logLevel = 'none' }: TailscaleOptions = {}): T
         if (outcome === 'timeout') {
           subprocess.kill();
           const { stdout, stderr } = await subprocess;
-          throw new Error(`[tailscale] serve was not ready after ${STARTUP_TIMEOUT_MS.toString()}ms, cli output:\n${stdout}\n${stderr}`);
+          throw new Error(`[tailscale] serve was not ready after ${String(STARTUP_TIMEOUT_MS)}ms, cli output:\n${stdout}\n${stderr}`);
         }
         throw new Error(`[tailscale] serve exited before becoming ready:\n${outcome.stdout}\n${outcome.stderr}`);
       } catch (error) {
@@ -94,12 +94,12 @@ export const createTailscale = ({ logLevel = 'none' }: TailscaleOptions = {}): T
       if (reused) return alreadyServed(url);
 
       logger.debug('tailscale', `starting persistent serve on ${url}`);
-      await execa('tailscale', ['serve', '--bg', `--https=${httpsPort.toString()}`, '--yes', port.toString()]);
+      await execa('tailscale', ['serve', '--bg', `--https=${String(httpsPort)}`, '--yes', String(port)]);
       logger.debug('tailscale', `persistent serve ready on ${url}`);
       return {
         url,
         stop: async () => {
-          await execa('tailscale', ['serve', `--https=${httpsPort.toString()}`, 'off']);
+          await execa('tailscale', ['serve', `--https=${String(httpsPort)}`, 'off']);
           logger.debug('tailscale', `persistent serve on ${url} removed`);
         },
       };
@@ -114,8 +114,8 @@ const readServeStatus = async (): Promise<ServeStatus> => {
   return serveStatusSchema.parseAsync(JSON.parse(stdout));
 };
 
-const findServe = ({ Web, Foreground }: ServeStatus, serveKey: string) =>
-  [{ Web }, ...Object.values(Foreground ?? {})].map((config) => config.Web?.[serveKey]).find((entry) => entry !== undefined);
+const findServe = ({ Web, Foreground = {} }: ServeStatus, serveKey: string) =>
+  [{ Web }, ...Object.values(Foreground)].map((config) => config.Web?.[serveKey]).find((entry) => entry !== undefined);
 
 const isInstalled = async (): Promise<boolean> => {
   try {

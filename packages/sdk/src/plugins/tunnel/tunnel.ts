@@ -7,10 +7,10 @@ export const createTunnel = (port: number) => {
 
   return {
     start: async (): Promise<{ url: string }> => {
-      logger.debug('tunnel', `connecting profile ${PROFILE} to port ${port.toString()}`);
+      logger.debug('tunnel', `connecting profile ${PROFILE} to port ${String(port)}`);
       connection = await client.tunnel.connect({
         profile: PROFILE,
-        routes: { [ROOT_ROUTE]: `127.0.0.1:${port.toString()}` },
+        routes: { [ROOT_ROUTE]: `127.0.0.1:${String(port)}` },
         onRouteConflict: 'fail',
         onEvent: logEvent,
       });
@@ -41,7 +41,7 @@ const logEvent = (event: OpenTunnelClientEvent) => {
       break;
     }
     case 'reconnecting': {
-      logger.debug('tunnel', `reconnecting (attempt ${event.attempt.toString()}) in ${event.delayMs.toString()}ms`);
+      logger.debug('tunnel', `reconnecting (attempt ${String(event.attempt)}) in ${String(event.delayMs)}ms`);
       break;
     }
     case 'route-conflict': {

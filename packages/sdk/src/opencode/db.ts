@@ -75,14 +75,14 @@ export const getSessionSummaries = (sessionIds: string[]): Success<Map<string, S
   const summaries = new Map<string, SessionSummary>();
 
   for (const row of rows.data) {
-    const lastModel = parseModel(row.model);
+    const lastModel = parseModel(row.model ?? undefined);
     if (lastModel.error) logger.warn('session', `Ignoring the model of session ${row.id}: ${lastModel.error.message}`);
     summaries.set(row.id, {
       lastModel: lastModel.data,
       title: row.title ?? undefined,
       timeIdle: row.time_idle ?? undefined,
       timeViewed: row.time_viewed ?? undefined,
-      outcome: toOutcome(row.idle_outcome),
+      outcome: toOutcome(row.idle_outcome ?? undefined),
     });
   }
 
@@ -129,8 +129,8 @@ const selectRows = <T>(sql: string, rowSchema: z.ZodMiniType<T>, params: string[
   return queried.error ? queried : validate(z.array(rowSchema), queried.data);
 };
 
-const parseModel = (model: string | null): Success<ModelRef | undefined> | Failure<Error> => {
-  if (model === null) return { data: undefined };
+const parseModel = (model: string | undefined): Success<ModelRef | undefined> | Failure<Error> => {
+  if (model === undefined) return { data: undefined };
   const json = attempt((): unknown => JSON.parse(model));
   if (json.error) return json;
   const parsed = validate(modelRefSchema, json.data);
@@ -141,7 +141,7 @@ const parseModel = (model: string | null): Success<ModelRef | undefined> | Failu
       };
 };
 
-const toOutcome = (value: string | null): SessionSummary['outcome'] => {
+const toOutcome = (value: string | undefined): SessionSummary['outcome'] => {
   switch (value) {
     case 'succeeded':
     case 'failed':
