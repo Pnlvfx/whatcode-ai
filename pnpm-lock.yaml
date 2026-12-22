@@ -199,11 +199,11 @@ importers:
         specifier: ^0.7.0
         version: 0.7.0
       '@goatjs/dbz':
-        specifier: ^2.119.0
-        version: 2.119.0(@types/node@26.6.12)
+        specifier: ^2.121.0
+        version: 2.121.0(@types/node@26.6.12)
       '@goatjs/doctor':
-        specifier: ^2.89.0
-        version: 2.89.0(supports-color@10.2.2)
+        specifier: ^2.90.0
+        version: 2.90.0(supports-color@10.2.2)
       '@goatjs/node-monorepo-eslint':
         specifier: ^3.61.0
         version: 3.61.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
@@ -254,8 +254,8 @@ importers:
         specifier: 3.10.2
         version: 3.10.2(@swc/core@1.16.2)(@swc/html@1.16.2)(clean-css@5.3.3)(cssnano@6.1.2(postcss@8.5.28))(csso@5.0.5)(esbuild@0.28.2)(html-minifier-terser@7.2.0)(lightningcss@1.33.0)(postcss@8.5.28)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sharp@0.35.5(@types/node@26.6.12))(supports-color@8.1.1)(svgo@3.3.5)
       '@goatjs/dbz':
-        specifier: ^2.119.0
-        version: 2.119.0(@types/node@26.6.12)
+        specifier: ^2.121.0
+        version: 2.121.0(@types/node@26.6.12)
       '@goatjs/rimraf':
         specifier: ^2.15.0
         version: 2.15.0
@@ -307,13 +307,13 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^2.1.13
-        version: 2.1.13(hono@5.0.3)
+        version: 2.1.13(hono@5.0.4)
       '@hono/standard-validator':
-        specifier: ^0.4.2
-        version: 0.4.2(@standard-schema/spec@1.1.0)(hono@5.0.3)
+        specifier: ^0.4.3
+        version: 0.4.3(@standard-schema/spec@1.1.0)(hono@5.0.4)
       '@opencode/client':
-        specifier: ^2.6.6
-        version: 2.6.6(effect@4.1.0)
+        specifier: ^2.6.7
+        version: 2.6.7(effect@4.1.0)
       '@opentunnel/client':
         specifier: ^0.7.0
         version: 0.7.0(effect@4.1.0)(undici@8.14.1)
@@ -324,8 +324,8 @@ importers:
         specifier: ^5.1.0
         version: 5.1.0
       hono:
-        specifier: ^5.0.3
-        version: 5.0.3
+        specifier: ^5.0.4
+        version: 5.0.4
       node-machine-id:
         specifier: ^1.1.12
         version: 1.1.12
@@ -337,8 +337,8 @@ importers:
         specifier: ^0.7.0
         version: 0.7.0
       '@goatjs/dbz':
-        specifier: ^2.119.0
-        version: 2.119.0(@types/node@26.6.12)
+        specifier: ^2.121.0
+        version: 2.121.0(@types/node@26.6.12)
       '@goatjs/node-monorepo-eslint':
         specifier: ^3.61.0
         version: 3.61.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
@@ -2055,15 +2055,15 @@ packages:
   '@goatjs/core-eslint@3.57.0':
     resolution: {integrity: sha512-Hy56agFXqVrtFn/gmykZ+odX0KPVCU1xo0yRlo0pD5tyyv+O6heJN4eDKqMkLtRK43gbTGyzU5RP0cSaeaTnZA==, tarball: https://europe-west8-npm.pkg.dev/open-gto-2/goat/@goatjs/core-eslint/-/@goatjs/core-eslint-3.57.0.tgz}
 
-  '@goatjs/core@2.61.0':
-    resolution: {integrity: sha512-Pp6oYy5CjuqPmColTLR+gBhLGNa91n2N8L/hdKDvcyBvyBO43SWFrX4PBWSWuDVful50MnL5EfVZBo5io3Kztw==, tarball: https://europe-west8-npm.pkg.dev/open-gto-2/goat/@goatjs/core/-/@goatjs/core-2.61.0.tgz}
+  '@goatjs/core@2.62.0':
+    resolution: {integrity: sha512-5LAHTxpaIQhAhG4gVpvIEksQyrxGzQjB+u2exnavN7cHXI3/dQKkDyN/3OlRMY+KB2Y4ONPAE2MGjMYgkLbrUA==, tarball: https://europe-west8-npm.pkg.dev/open-gto-2/goat/@goatjs/core/-/@goatjs/core-2.62.0.tgz}
 
-  '@goatjs/dbz@2.119.0':
-    resolution: {integrity: sha512-wF279XqmcfgMAy82EGKw8HKv+P/5fncYD07Zzrt9fMcaLjEOyCejuYcgxRo1YqRtnx+/Oxj/y8dGJ0jZiphO3w==, tarball: https://europe-west8-npm.pkg.dev/open-gto-2/goat/@goatjs/dbz/-/@goatjs/dbz-2.119.0.tgz}
+  '@goatjs/dbz@2.121.0':
+    resolution: {integrity: sha512-0oMWVEif5Yd8c3o0y38uBlgJmE6aOX6Q9WuEenuIz+RymEMvT08xJHpZR3IuM0jKsMLQRXvt8Eabe1Jtwn37Lg==, tarball: https://europe-west8-npm.pkg.dev/open-gto-2/goat/@goatjs/dbz/-/@goatjs/dbz-2.121.0.tgz}
     hasBin: true
 
-  '@goatjs/doctor@2.89.0':
-    resolution: {integrity: sha512-bAs2aHwBgxmYGLsbdZ1wZkIXdt6/GWgyl/NfcYvhdNFbt/3lGVNnGX53ZymbWJwzZa8D0QL+E5R4v3CK4XFHDw==, tarball: https://europe-west8-npm.pkg.dev/open-gto-2/goat/@goatjs/doctor/-/@goatjs/doctor-2.89.0.tgz}
+  '@goatjs/doctor@2.90.0':
+    resolution: {integrity: sha512-+B8cqP0PdzqTbTUsmw6pitqBXslBSRv4tsGyzxR9LQrQ6Dw3eRLWSZYCH9vW1d6sPLk0Ib0M32tuPlDwY5PF3w==, tarball: https://europe-west8-npm.pkg.dev/open-gto-2/goat/@goatjs/doctor/-/@goatjs/doctor-2.90.0.tgz}
     hasBin: true
 
   '@goatjs/node-eslint@3.61.0':
@@ -2072,8 +2072,8 @@ packages:
   '@goatjs/node-monorepo-eslint@3.61.0':
     resolution: {integrity: sha512-T1Sl2k4u+apqQVqNLok5ssMmAwGMu3P2CW9yU85cLLYbbxkWMcDYD/OPR+vESoLYzu0OsngWNJWMfRH4pHEtsA==, tarball: https://europe-west8-npm.pkg.dev/open-gto-2/goat/@goatjs/node-monorepo-eslint/-/@goatjs/node-monorepo-eslint-3.61.0.tgz}
 
-  '@goatjs/node@2.51.0':
-    resolution: {integrity: sha512-+67cMJCH35VVDaAlm9B00Er6VLP+ypOhTmk/P0zMFUAkdUVELMu1jm6p5D29sdrPzuTlmgh9mOhhhrQel8nbxg==, tarball: https://europe-west8-npm.pkg.dev/open-gto-2/goat/@goatjs/node/-/@goatjs/node-2.51.0.tgz}
+  '@goatjs/node@2.52.0':
+    resolution: {integrity: sha512-6LCdIMZUJNMV5nVxZEtWjWi/NHwoWRk+92490k+cr5NPrz/cpZoS+aaex1/5iRBSuv9IjoZFWPR86g2clA/h2A==, tarball: https://europe-west8-npm.pkg.dev/open-gto-2/goat/@goatjs/node/-/@goatjs/node-2.52.0.tgz}
 
   '@goatjs/rimraf@2.15.0':
     resolution: {integrity: sha512-Q014tkfFd8PhHXHlRmOfdZx/4IsiiBsVH4IeWTnytLc3rz2L08mE5CHcMDKOGtmNtcZh+FUtL3OgUV5ZoBr6JA==, tarball: https://europe-west8-npm.pkg.dev/open-gto-2/goat/@goatjs/rimraf/-/@goatjs/rimraf-2.15.0.tgz}
@@ -2084,8 +2084,8 @@ packages:
     peerDependencies:
       typescript: '*'
 
-  '@goatjs/zod@2.33.0':
-    resolution: {integrity: sha512-bYyW+C8FakPFGjNuR6arzV/RPyOAm8sUcoMmqPzcBSwV0NyIMLL3Zw7X+j4TTjXgWZkINT33DOc+sVRBYMyWHA==, tarball: https://europe-west8-npm.pkg.dev/open-gto-2/goat/@goatjs/zod/-/@goatjs/zod-2.33.0.tgz}
+  '@goatjs/zod@2.35.0':
+    resolution: {integrity: sha512-ax7VoV/AGdqcsiFTFmLmM0X+tL9nMZsqI8mnShYbrlapN9861qn5BbOAJEvH7hYPjGsifhMaEDg41/gXDq7MGg==, tarball: https://europe-west8-npm.pkg.dev/open-gto-2/goat/@goatjs/zod/-/@goatjs/zod-2.35.0.tgz}
     peerDependencies:
       zod: '*'
 
@@ -2101,8 +2101,8 @@ packages:
     peerDependencies:
       hono: ^4 || ^5.0.0-0
 
-  '@hono/standard-validator@0.4.2':
-    resolution: {integrity: sha512-DRYrtOk+IJTvToEplMA0CE0kJ3LiRBuF1sOdlVqObn9HBTQvkWNExnnJf67n8h6o4NDnbGG32oyMOEThbc4uSw==}
+  '@hono/standard-validator@0.4.3':
+    resolution: {integrity: sha512-JwGs2ScQ8sVurnvbw++wFdcH9uC/+P+cAeCf4UpBzov8eOUSi+HIFROT/drOfKm2q1y3mxpB0oLEwi7mTL5h+Q==}
     peerDependencies:
       '@standard-schema/spec': ^1.0.0
       hono: '>=4.11.2'
@@ -2641,8 +2641,8 @@ packages:
     resolution: {integrity: sha512-oGB+UxlgWcgQkgwo8GcEGwemoTFt3FIO9ababBmaGwXIoBKZ+GTy0pP185beGg7Llih/NSHSV2XAs1lnznocSg==}
     engines: {node: '>= 8'}
 
-  '@opencode/client@2.6.6':
-    resolution: {integrity: sha512-m8X7AxB2ec/REbpHGnpalZPgzWJSgZzraGOkcza9kOObZLYcn/4VOZTzqILIe7sXXnjvxsVxeWyp0EGpMYTNNA==}
+  '@opencode/client@2.6.7':
+    resolution: {integrity: sha512-fNna0WhAGtfW6PTRwFM469bhlXDzK5JbXWQTCTVa5lJBYIEWr/fbSdeS9a2AVfXbUdD0KeD5e+0TQY5iVNhjmA==}
     peerDependencies:
       effect: 4.1.0
       solid-js: '>=1.9.0'
@@ -2652,11 +2652,11 @@ packages:
       solid-js:
         optional: true
 
-  '@opencode/protocol@2.6.6':
-    resolution: {integrity: sha512-v8oXcPVwGex6rbBZe8ds2imRK/1YS8ffPF7xH50AJ2LlfKQkPRB89WjAk8nxzw9qAEeL/0zVaVTxrx5ejE8TFA==}
+  '@opencode/protocol@2.6.7':
+    resolution: {integrity: sha512-RG/QTyeAax5sHiHyJpkhboiSHOxcrFGbMgHUGAWpLwkfcFZkBLIm2d0/sefzDb1BMyEnkltj7AOXeE4oOUBc8Q==}
 
-  '@opencode/schema@2.6.6':
-    resolution: {integrity: sha512-WafLKvbQoS/3aaVeWvpr1OiJ4bExPzv8BNov4eb3UwLthEr6VYbV6CKi9DiY1YwKLmNCOdC2G0xET9dC7adUaQ==}
+  '@opencode/schema@2.6.7':
+    resolution: {integrity: sha512-kxcds3f+0CW9Xq1muuxgroPVezREYdsEpi8mixQTXaoebEwO/1/6zDIkRq3O7DPokyYGkVkFyTz1FMbtbrDXUQ==}
 
   '@opentunnel/client@0.7.0':
     resolution: {integrity: sha512-JAbqkXbmawcZAMjFYHcANtcYHleV7JvdoZVWj4kc2ne/TNGoID85x5Qe/+4e04yOaMWRETjAWqYlYDycSst4hw==}
@@ -3975,8 +3975,8 @@ packages:
     resolution: {integrity: sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==}
     engines: {node: 18 || 20 || >=22}
 
-  baseline-browser-mapping@2.11.45:
-    resolution: {integrity: sha512-jGxu1T0sEMbUclTZUWjvzFS07g157xXDJsNtift5Tj/j1anqGYRDV9YriaNBWImKyzOMvKS4VLP7azfl4D4gWQ==}
+  baseline-browser-mapping@2.11.46:
+    resolution: {integrity: sha512-Jk24mGVzPSBapc3c6BQYCfVl0utM/TSF2m45rv7N751py9N6Xyfu+gDyAXEUxxREstjLmpCgHq4ucYuQaP9BQQ==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -4019,8 +4019,8 @@ packages:
     resolution: {integrity: sha512-yQbXgO/OSZVD2IsiLlro+7Hf6Q18EJrKSEsdoMzKePKXct3gvD8oLcOQdIzGupr5Fj+EDe8gO/lxc1BzfMpxvA==}
     engines: {node: '>=8'}
 
-  browserslist@4.29.6:
-    resolution: {integrity: sha512-CmVVIQ3RVc5HxYEc9X84GvxK/C8C1wH8TlKAiO7uTxF8PDwt7r8t9Qk3J9NkMOVzX5O/HbLv3yzxZg9HPrnI9w==}
+  browserslist@4.30.0:
+    resolution: {integrity: sha512-t4ozzUM4hG9tl8A7aKwCVFmXBSbKDkYeduivsnuYQ50ZremInN4uYkxAq4AnwqLxOp03cC4cMf3Dl2VkCxOUEQ==}
     engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
     hasBin: true
 
@@ -4299,8 +4299,8 @@ packages:
     resolution: {integrity: sha512-HdxRxuS8bBXVIuo4V82gvSwAXT0vYQUizrjs/izmPg5JdDstr8v8I5hduGL3iQbG+o310dUDxC4+LetuS5hu9w==}
     engines: {node: '>=22'}
 
-  conventional-changelog-conventionalcommits@10.4.2:
-    resolution: {integrity: sha512-kc3D84Ljlocr3NR2vvz0CNoaZAjHZq2T6dN61gsXB81jowO9nc1ucQr3xmVPnwfyfABWi3gf3eUbN0ZoF8/iHw==}
+  conventional-changelog-conventionalcommits@10.4.3:
+    resolution: {integrity: sha512-QdZaVUsgAa2TGNmpiUi+oIcqW/jL4q2N4hoG9z6qoTk7LRY7/+PLBeDEqkdVtXTan1LRF7utdp3tOONOkmb+6w==}
     engines: {node: '>=22'}
 
   conventional-changelog-preset-loader@6.0.1:
@@ -5418,8 +5418,8 @@ packages:
   hoist-non-react-statics@3.3.2:
     resolution: {integrity: sha512-/gGivxi8JPKWNm/W0jSmzcMPpfpPLc3dY/6GxhX2hQ9iGj3aDfklV4ET7NjKpSinLpJ5vafa9iiGIEZg10SfBw==}
 
-  hono@5.0.3:
-    resolution: {integrity: sha512-2xMH6gh8+aX9cAOtx+IflNZIwEHP5tvs7ENACWW07kyAIAdSqKl3XkfcTvZLfIgmAuPvhOSVcCW6toMOMpHANw==}
+  hono@5.0.4:
+    resolution: {integrity: sha512-W/f29eDpgufXaNC7fciTRv5kWzK8clsJ5a6iK2qqqFA/z+t+Px7XkzV57TTwwOPLZEi2eCzYBEePyJ/vHQQ4nQ==}
     engines: {node: '>=22.12.0'}
 
   hookified@1.15.1:
@@ -6063,8 +6063,8 @@ packages:
     resolution: {integrity: sha512-ozCC6gdQ+glXOQsveKD0YsDy8DSQFjDTz4zyzEHNV5+JP5D62LmfDZ6o1cycFx9ouG940M5dE8C8CTewdj2YWQ==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
-  lru-cache@11.6.3:
-    resolution: {integrity: sha512-bRx0MIfLd1NVOLmgnbTRw81pAj6UkXquFg2M3n6e2f8Bsw2C3Woh0gNMIgYdeZ8pbiPCEGAMBC1iy1FOjVLosg==}
+  lru-cache@11.6.4:
+    resolution: {integrity: sha512-DGhmmNO2DWLt3F78HM4TyqPfT3sFdQMOwqKvDRqdLfBPBnPeyGrXi+haxlZqTEKiyHO0RPNnlJVs5DrqvTAg+w==}
     engines: {node: 20 || >=22}
 
   lru-cache@5.1.1:
@@ -6358,8 +6358,8 @@ packages:
   minimalistic-assert@1.0.1:
     resolution: {integrity: sha512-UtJcAD4yEaGtjPezWuO9wC4nwUnVH/8/Im3yEHQP4b67cXlD/Qr9hdITCU1xDbSEXg2XKNaP8jsReV7vQd00/A==}
 
-  minimatch@11.0.19:
-    resolution: {integrity: sha512-k74Kq8GIMPEh/ygepGxIYNv/AMT1lf98ckFRB9HnSAkGdEjyXih2Y+kb/jGLU8myZtadZa2ldDunKROH4rEn6Q==}
+  minimatch@11.0.20:
+    resolution: {integrity: sha512-X7fy4MvfXcAfczUoo+PJm3HGgJQW6AeDXTjrfTSj3CQe7kWrSP34FataWix0jI5+nyhWFoLtnP9nuyKWjpOqhw==}
     engines: {node: 20 || >=22}
 
   minimatch@3.1.5:
@@ -8636,7 +8636,7 @@ snapshots:
     dependencies:
       '@babel/compat-data': 7.29.17
       '@babel/helper-validator-option': 7.29.17
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       lru-cache: 5.1.1
       semver: 6.3.2
 
@@ -9515,7 +9515,7 @@ snapshots:
   '@commitlint/config-conventional@21.3.0':
     dependencies:
       '@commitlint/types': 21.3.0
-      conventional-changelog-conventionalcommits: 10.4.2
+      conventional-changelog-conventionalcommits: 10.4.3
 
   '@commitlint/config-validator@21.3.0':
     dependencies:
@@ -10127,7 +10127,7 @@ snapshots:
       '@rspack/core': 1.7.12
       '@swc/core': 1.16.2
       '@swc/html': 1.16.2
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       lightningcss: 1.33.0
       semver: 7.8.6
       swc-loader: 0.2.7(@swc/core@1.16.2)(webpack@5.111.1(@swc/core@1.16.2)(@swc/html@1.16.2)(clean-css@5.3.3)(cssnano@6.1.2(postcss@8.5.28))(csso@5.0.5)(esbuild@0.28.2)(html-minifier-terser@7.2.0)(lightningcss@1.33.0)(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.12))(svgo@3.3.5))
@@ -11120,7 +11120,7 @@ snapshots:
     dependencies:
       '@eslint/object-schema': 3.0.5
       debug: 4.4.3(supports-color@10.2.2)
-      minimatch: 11.0.19
+      minimatch: 11.0.20
     transitivePeerDependencies:
       - supports-color
 
@@ -11194,17 +11194,17 @@ snapshots:
       - tsrs
       - typescript
 
-  '@goatjs/core@2.61.0': {}
+  '@goatjs/core@2.62.0': {}
 
-  '@goatjs/dbz@2.119.0(@types/node@26.6.12)':
+  '@goatjs/dbz@2.121.0(@types/node@26.6.12)':
     dependencies:
-      '@goatjs/core': 2.61.0
-      '@goatjs/node': 2.51.0
+      '@goatjs/core': 2.62.0
+      '@goatjs/node': 2.52.0
       '@goatjs/rimraf': 2.15.0
-      '@goatjs/zod': 2.33.0(zod@4.6.7)
+      '@goatjs/zod': 2.35.0(zod@4.6.7)
       '@inquirer/prompts': 10.0.1(@types/node@26.6.12)
       conventional-changelog: 8.1.3
-      conventional-changelog-conventionalcommits: 10.4.2
+      conventional-changelog-conventionalcommits: 10.4.3
       execa: 10.2.1
       sort-package-json: 4.2.0
       typescript: 6.0.3
@@ -11213,11 +11213,11 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  '@goatjs/doctor@2.89.0(supports-color@10.2.2)':
+  '@goatjs/doctor@2.90.0(supports-color@10.2.2)':
     dependencies:
       '@babel/types': 8.1.8
       '@fbtjs/default-collection-transform': 1.0.0(babel-plugin-fbt@1.0.0)(supports-color@10.2.2)
-      '@goatjs/core': 2.61.0
+      '@goatjs/core': 2.62.0
       '@goatjs/rimraf': 2.15.0
       babel-plugin-fbt: 1.0.0(@fbtjs/default-collection-transform@1.0.0)(supports-color@10.2.2)
       babel-plugin-fbt-runtime: 1.0.0(babel-plugin-fbt@1.0.0)(supports-color@10.2.2)
@@ -11265,9 +11265,9 @@ snapshots:
       - tsrs
       - typescript
 
-  '@goatjs/node@2.51.0':
+  '@goatjs/node@2.52.0':
     dependencies:
-      '@goatjs/core': 2.61.0
+      '@goatjs/core': 2.62.0
       sanitize-filename: 1.6.5
 
   '@goatjs/rimraf@2.15.0': {}
@@ -11276,8 +11276,9 @@ snapshots:
     dependencies:
       typescript: 6.0.3
 
-  '@goatjs/zod@2.33.0(zod@4.6.7)':
+  '@goatjs/zod@2.35.0(zod@4.6.7)':
     dependencies:
+      '@goatjs/core': 2.62.0
       zod: 4.6.7
 
   '@hapi/hoek@9.3.0': {}
@@ -11286,14 +11287,14 @@ snapshots:
     dependencies:
       '@hapi/hoek': 9.3.0
 
-  '@hono/node-server@2.1.13(hono@5.0.3)':
+  '@hono/node-server@2.1.13(hono@5.0.4)':
     dependencies:
-      hono: 5.0.3
+      hono: 5.0.4
 
-  '@hono/standard-validator@0.4.2(@standard-schema/spec@1.1.0)(hono@5.0.3)':
+  '@hono/standard-validator@0.4.3(@standard-schema/spec@1.1.0)(hono@5.0.4)':
     dependencies:
       '@standard-schema/spec': 1.1.0
-      hono: 5.0.3
+      hono: 5.0.4
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -11805,19 +11806,19 @@ snapshots:
       '@nodelib/fs.scandir': 2.1.5
       fastq: 1.20.3
 
-  '@opencode/client@2.6.6(effect@4.1.0)':
+  '@opencode/client@2.6.7(effect@4.1.0)':
     dependencies:
-      '@opencode/protocol': 2.6.6
-      '@opencode/schema': 2.6.6
+      '@opencode/protocol': 2.6.7
+      '@opencode/schema': 2.6.7
     optionalDependencies:
       effect: 4.1.0
 
-  '@opencode/protocol@2.6.6':
+  '@opencode/protocol@2.6.7':
     dependencies:
-      '@opencode/schema': 2.6.6
+      '@opencode/schema': 2.6.7
       effect: 4.1.0
 
-  '@opencode/schema@2.6.6':
+  '@opencode/schema@2.6.7':
     dependencies:
       '@standard-schema/spec': 1.1.0
       effect: 4.1.0
@@ -12664,7 +12665,7 @@ snapshots:
       '@typescript-eslint/types': 8.76.0
       '@typescript-eslint/visitor-keys': 8.76.0
       debug: 4.4.3(supports-color@10.2.2)
-      minimatch: 11.0.19
+      minimatch: 11.0.20
       semver: 7.8.6
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@6.0.3)
@@ -12963,7 +12964,7 @@ snapshots:
 
   autoprefixer@10.6.1(postcss@8.5.28):
     dependencies:
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       caniuse-lite: 1.0.30001835
       fraction.js: 5.3.4
       picocolors: 1.1.1
@@ -13051,7 +13052,7 @@ snapshots:
 
   balanced-match@4.0.4: {}
 
-  baseline-browser-mapping@2.11.45: {}
+  baseline-browser-mapping@2.11.46: {}
 
   batch@0.6.1: {}
 
@@ -13118,13 +13119,13 @@ snapshots:
     dependencies:
       fill-range: 7.1.1
 
-  browserslist@4.29.6:
+  browserslist@4.30.0:
     dependencies:
-      baseline-browser-mapping: 2.11.45
+      baseline-browser-mapping: 2.11.46
       caniuse-lite: 1.0.30001835
       electron-to-chromium: 1.5.513
       node-releases: 2.0.70
-      update-browserslist-db: 1.4.0(browserslist@4.29.6)
+      update-browserslist-db: 1.4.0(browserslist@4.30.0)
 
   buffer-from@1.1.2: {}
 
@@ -13194,7 +13195,7 @@ snapshots:
 
   caniuse-api@3.0.0:
     dependencies:
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       caniuse-lite: 1.0.30001835
       lodash.memoize: 4.1.2
       lodash.uniq: 4.5.0
@@ -13399,7 +13400,7 @@ snapshots:
     dependencies:
       '@conventional-changelog/template': 1.4.2
 
-  conventional-changelog-conventionalcommits@10.4.2:
+  conventional-changelog-conventionalcommits@10.4.3:
     dependencies:
       '@conventional-changelog/template': 1.4.2
 
@@ -13454,7 +13455,7 @@ snapshots:
 
   core-js-compat@3.51.0:
     dependencies:
-      browserslist: 4.29.6
+      browserslist: 4.30.0
 
   core-js@3.50.0: {}
 
@@ -13572,7 +13573,7 @@ snapshots:
   cssnano-preset-advanced@6.1.2(postcss@8.5.28):
     dependencies:
       autoprefixer: 10.6.1(postcss@8.5.28)
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       cssnano-preset-default: 6.1.2(postcss@8.5.28)
       postcss: 8.5.28
       postcss-discard-unused: 6.0.5(postcss@8.5.28)
@@ -13582,7 +13583,7 @@ snapshots:
 
   cssnano-preset-default@6.1.2(postcss@8.5.28):
     dependencies:
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       css-declaration-sorter: 7.4.0(postcss@8.5.28)
       cssnano-utils: 4.0.2(postcss@8.5.28)
       postcss: 8.5.28
@@ -13975,7 +13976,7 @@ snapshots:
       eslint: 10.17.0(jiti@2.7.0)(supports-color@10.2.2)
       eslint-import-context: 0.2.2(@typescript-eslint/utils@8.76.0(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(unrs-resolver@1.13.0)
       is-glob: 4.0.3
-      minimatch: 11.0.19
+      minimatch: 11.0.20
       semver: 7.8.6
       stable-hash-x: 0.2.0
       unrs-resolver: 1.13.0
@@ -14061,7 +14062,7 @@ snapshots:
       globals: 17.15.0
       jsx-ast-utils-x: 0.1.0
       lodash.merge: 4.6.2
-      minimatch: 11.0.19
+      minimatch: 11.0.20
       scslre: 0.3.0
       semver: 7.8.6
       ts-api-utils: 2.5.0(typescript@6.0.3)
@@ -14072,7 +14073,7 @@ snapshots:
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))
       '@eslint/css-tree': 4.1.5
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       change-case: 5.4.4
       character-entities-html4: 2.1.0
       ci-info: 4.5.0
@@ -14085,7 +14086,7 @@ snapshots:
       identifier-regex: 1.1.0
       indent-string: 5.0.0
       is-builtin-module: 5.0.0
-      minimatch: 11.0.19
+      minimatch: 11.0.20
       parse5: 8.1.1
       pluralize: 8.0.0
       quote-js-string: 0.1.0
@@ -14135,7 +14136,7 @@ snapshots:
       imurmurhash: 0.1.4
       is-glob: 4.0.3
       json-stable-stringify-without-jsonify: 1.0.1
-      minimatch: 11.0.19
+      minimatch: 11.0.20
       natural-compare: 1.4.0
       optionator: 0.9.4
     optionalDependencies:
@@ -14735,7 +14736,7 @@ snapshots:
     dependencies:
       react-is: 16.13.1
 
-  hono@5.0.3: {}
+  hono@5.0.4: {}
 
   hookified@1.15.1: {}
 
@@ -14743,7 +14744,7 @@ snapshots:
 
   hosted-git-info@9.0.3:
     dependencies:
-      lru-cache: 11.6.3
+      lru-cache: 11.6.4
 
   hpack.js@2.1.6:
     dependencies:
@@ -15297,7 +15298,7 @@ snapshots:
 
   lowercase-keys@3.0.0: {}
 
-  lru-cache@11.6.3: {}
+  lru-cache@11.6.4: {}
 
   lru-cache@5.1.1:
     dependencies:
@@ -15890,7 +15891,7 @@ snapshots:
 
   minimalistic-assert@1.0.1: {}
 
-  minimatch@11.0.19:
+  minimatch@11.0.20:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.9
       brace-expansion: 5.1.6
@@ -16328,7 +16329,7 @@ snapshots:
 
   postcss-colormin@6.1.0(postcss@8.5.28):
     dependencies:
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       caniuse-api: 3.0.0
       colord: 2.10.0
       postcss: 8.5.28
@@ -16336,7 +16337,7 @@ snapshots:
 
   postcss-convert-values@6.1.0(postcss@8.5.28):
     dependencies:
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       postcss: 8.5.28
       postcss-value-parser: 4.2.0
 
@@ -16460,7 +16461,7 @@ snapshots:
 
   postcss-merge-rules@6.1.1(postcss@8.5.28):
     dependencies:
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       caniuse-api: 3.0.0
       cssnano-utils: 4.0.2(postcss@8.5.28)
       postcss: 8.5.28
@@ -16480,7 +16481,7 @@ snapshots:
 
   postcss-minify-params@6.1.0(postcss@8.5.28):
     dependencies:
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       cssnano-utils: 4.0.2(postcss@8.5.28)
       postcss: 8.5.28
       postcss-value-parser: 4.2.0
@@ -16549,7 +16550,7 @@ snapshots:
 
   postcss-normalize-unicode@6.1.0(postcss@8.5.28):
     dependencies:
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       postcss: 8.5.28
       postcss-value-parser: 4.2.0
 
@@ -16630,7 +16631,7 @@ snapshots:
       '@csstools/postcss-trigonometric-functions': 4.0.9(postcss@8.5.28)
       '@csstools/postcss-unset-value': 4.0.0(postcss@8.5.28)
       autoprefixer: 10.6.1(postcss@8.5.28)
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       css-blank-pseudo: 7.0.1(postcss@8.5.28)
       css-has-pseudo: 7.0.3(postcss@8.5.28)
       css-prefers-color-scheme: 10.0.0(postcss@8.5.28)
@@ -16674,7 +16675,7 @@ snapshots:
 
   postcss-reduce-initial@6.1.0(postcss@8.5.28):
     dependencies:
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       caniuse-api: 3.0.0
       postcss: 8.5.28
 
@@ -17497,7 +17498,7 @@ snapshots:
 
   stylehacks@6.1.1(postcss@8.5.28):
     dependencies:
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       postcss: 8.5.28
       postcss-selector-parser: 6.1.4
 
@@ -17754,9 +17755,9 @@ snapshots:
       '@unrs/resolver-binding-win32-ia32-msvc': 1.13.0
       '@unrs/resolver-binding-win32-x64-msvc': 1.13.0
 
-  update-browserslist-db@1.4.0(browserslist@4.29.6):
+  update-browserslist-db@1.4.0(browserslist@4.30.0):
     dependencies:
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       escalade: 3.2.0
       picocolors: 1.1.1
 
@@ -17936,7 +17937,7 @@ snapshots:
       '@webassemblyjs/ast': 1.14.1
       '@webassemblyjs/wasm-edit': 1.14.1
       '@webassemblyjs/wasm-parser': 1.14.1
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       chrome-trace-event: 1.0.4
       enhanced-resolve: 5.27.3
       es-module-lexer: 2.3.2
