@@ -43,7 +43,7 @@
     "@eslint/config-helpers": "^0.7.0",
     "@goatjs/dbz": "^2.121.0",
     "@goatjs/doctor": "^2.90.0",
-    "@goatjs/node-monorepo-eslint": "^3.61.0",
+    "@goatjs/node-monorepo-eslint": "^3.62.0",
     "lefthook": "^2.3.3",
     "prettier": "^3.10.3",
     "turbo": "^2.11.17",
