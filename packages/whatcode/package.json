@@ -1,6 +1,6 @@
 {
   "name": "@whatcode-ai/whatcode",
-  "version": "2.10.0",
+  "version": "2.11.0",
   "description": "CLI to start OpenCode and optionally expose it over HTTPS. Connect to your AI coding assistant from anywhere.",
   "keywords": [
     "opencode",

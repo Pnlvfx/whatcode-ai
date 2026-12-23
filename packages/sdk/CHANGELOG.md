@@ -1,3 +1,5 @@
+## [2.11.0](compare/%40whatcode-ai%2Fsdk%402.10.0...%40whatcode-ai%2Fsdk%402.11.0) "@whatcode-ai/sdk" (2026-12-23)
+
 ## [2.10.0](compare/%40whatcode-ai%2Fsdk%402.9.0...%40whatcode-ai%2Fsdk%402.10.0) "@whatcode-ai/sdk" (2026-12-17)
 
 ## [2.9.0](compare/%40whatcode-ai%2Fsdk%402.8.3...%40whatcode-ai%2Fsdk%402.9.0) "@whatcode-ai/sdk" (2026-12-09)
