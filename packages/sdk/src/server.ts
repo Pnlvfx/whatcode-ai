@@ -66,7 +66,7 @@ const createProxy = (endpoint: Endpoint) => {
   return async ({ req: { raw } }: Context) => {
     const { pathname, search } = new URL(raw.url);
     const upstream = await fetch(`${endpoint.url}${pathname}${search}`, buildUpstreamInit(raw, host, authorization));
-    if (!upstream.ok) {
+    if (!upstream.ok && upstream.status !== 304) {
       logger.error('opencode-error', `Upstream ${raw.method} ${pathname}${search} failed with ${String(upstream.status)}`);
     }
     return new Response(upstream.body, { status: upstream.status, headers: buildResponseHeaders(upstream.headers) });
