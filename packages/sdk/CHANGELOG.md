@@ -1,3 +1,9 @@
+## [2.12.0](compare/%40whatcode-ai%2Fsdk%402.11.0...%40whatcode-ai%2Fsdk%402.12.0) "@whatcode-ai/sdk" (2026-12-24)
+
+### Bug Fixes
+
+* stop printing 304 as error f11d8d5
+
 ## [2.11.0](compare/%40whatcode-ai%2Fsdk%402.10.0...%40whatcode-ai%2Fsdk%402.11.0) "@whatcode-ai/sdk" (2026-12-23)
 
 ## [2.10.0](compare/%40whatcode-ai%2Fsdk%402.9.0...%40whatcode-ai%2Fsdk%402.10.0) "@whatcode-ai/sdk" (2026-12-17)
