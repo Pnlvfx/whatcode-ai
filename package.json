@@ -43,10 +43,10 @@
     "@eslint/config-helpers": "^0.7.0",
     "@goatjs/dbz": "^2.121.0",
     "@goatjs/doctor": "^2.90.0",
-    "@goatjs/node-monorepo-eslint": "^3.62.0",
+    "@goatjs/node-monorepo-eslint": "^3.64.0",
     "lefthook": "^2.3.3",
     "prettier": "^3.10.3",
-    "turbo": "^2.11.17",
+    "turbo": "^2.11.18",
     "typescript": "^6.0.3"
   },
   "packageManager": "pnpm@12.31.0"

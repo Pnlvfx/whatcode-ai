@@ -1,4 +1,4 @@
-import type { SessionMessageAssistant, V2Event, PermissionAsked, SessionExecutionFailed, FormCreated } from '@opencode/client';
+import type { SessionMessageAssistant, PermissionAsked, SessionExecutionFailed, FormCreated } from '@opencode/client';
 import type { WhatCodeClient } from '../opencode/client.ts';
 import { setTimeout } from 'node:timers/promises';
 import { forwardToRelay } from './forward.ts';
@@ -193,7 +193,7 @@ export const startNotifications = (client: WhatCodeClient): void => {
     }
   };
 
-  registerEventHandler((event: V2Event): void => {
+  registerEventHandler((event): void => {
     // eslint-disable-next-line @typescript-eslint/switch-exhaustiveness-check
     switch (event.type) {
       case 'session.execution.succeeded': {
